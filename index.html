@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROUGE MOTO Casablanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cairo:wght@400;600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Intro -->
+  <div class="intro" aria-hidden="true"><span class="logo__mark">R</span><span class="intro__word">ROUGE<b>MOTO</b></span></div>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="header" id="header">
+    <div class="wrap header__in">
+      <a href="#top" class="logo"><span class="logo__mark">R</span><span class="logo__text">ROUGE<b>MOTO</b></span></a>
+      <nav class="nav" id="nav">
+        <a href="#catalogue" data-i18n="nav1">Catalogue</a>
+        <a href="#atelier" data-i18n="nav2">Atelier</a>
+        <a href="#financement" data-i18n="nav3">Financement</a>
+        <a href="#services" data-i18n="nav4">Services</a>
+        <a href="#contact" data-i18n="nav5">Contact</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Langue">
+        <button data-lang="fr" class="is-on">FR</button><button data-lang="ar">ع</button>
+      </div>
+      <a class="btn btn--red btn--sm wa" data-wa="hello" target="_blank" rel="noopener" data-i18n="wa">WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero__panel"></div>
+    <div class="hero__ghost" aria-hidden="true">600</div>
+    <div class="wrap hero__in">
+      <div class="hero__txt">
+        <p class="eyebrow" data-i18n="h_eye">Assemblé à Casablanca · Livré partout au Maroc</p>
+        <h1 data-i18n="h_title">La route<br/>en <em>rouge</em><br/>et noir.</h1>
+        <p class="lead" data-i18n="h_lead">Scooters, motos de 125 à 600cc, trails et triporteurs. Chaque machine est assemblée, réglée et testée dans notre atelier avant de vous être remise.</p>
+        <div class="row">
+          <a href="#catalogue" class="btn btn--red" data-i18n="h_b1">Voir le catalogue</a>
+          <a href="#financement" class="btn btn--ghost" data-i18n="h_b2">Simuler un crédit</a>
+        </div>
+        <ul class="stats">
+          <li><strong>15+</strong><span data-i18n="s1">modèles en stock</span></li>
+          <li><strong>12</strong><span data-i18n="s2">mois de garantie</span></li>
+          <li><strong data-i18n="s3v">48h</strong><span data-i18n="s3">livraison à Casa</span></li>
+        </ul>
+      </div>
+      <div class="hero__pic">
+        <div class="speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="hero__bike spin" data-art="sport" data-color="#0b0b0c"></div>
+        <div class="hero__floor"></div>
+        <div class="hero__tag"><b>RR 600</b><small data-i18n="from">à partir de</small><span class="js-price" data-p="54900"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BANDEAU ============ -->
+  <div class="ticker" aria-hidden="true"><div class="ticker__track" id="ticker"></div></div>
+
+  <!-- ============ GAMME ============ -->
+  <section class="band" id="gamme">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="g_eye">Notre gamme</p>
+        <h2 data-i18n="g_title">Une machine pour chaque route</h2>
+      </div>
+      <div class="types" id="types"></div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWROOM ============ -->
+  <section class="show" id="showroom">
+    <div class="wrap show__in">
+      <div class="show__pic reveal">
+        <div class="show__ring"></div>
+        <div class="show__bike" id="show-bike"></div>
+      </div>
+      <div class="show__txt reveal">
+        <p class="eyebrow" data-i18n="sh_eye">Modèle phare</p>
+        <h2 class="show__name">RR 600</h2>
+        <p data-i18n="sh_txt">Notre sportive la plus puissante : moteur 600cc, fourche inversée, freinage radial et ABS. Assemblée et réglée à Casablanca.</p>
+        <div class="show__specs">
+          <div><strong>600</strong><span data-i18n="u_cc">cc</span></div>
+          <div><strong>58</strong><span data-i18n="u_ch">ch</span></div>
+          <div><strong>195</strong><span data-i18n="u_kmh">km/h</span></div>
+          <div><strong>198</strong><span data-i18n="u_kg">kg</span></div>
+        </div>
+        <div class="swatches" id="swatches">
+          <span data-i18n="color">Couleur</span>
+          <button style="--c:#e10600" data-c="#e10600" class="is-on" aria-label="Rouge"></button>
+          <button style="--c:#1d1d20" data-c="#0b0b0c" aria-label="Noir"></button>
+          <button style="--c:#f2f2f2" data-c="#ffffff" aria-label="Blanc"></button>
+        </div>
+        <div class="row">
+          <span class="show__price js-price" data-p="54900"></span>
+          <a class="btn btn--red wa" data-wa="rr600" target="_blank" rel="noopener" data-i18n="want">Je la veux</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATALOGUE ============ -->
+  <section class="band" id="catalogue">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="c_eye">Catalogue</p>
+        <h2 data-i18n="c_title">Trouvez votre machine</h2>
+        <p data-i18n="c_sub">Prix TTC, assemblage et contrôle inclus.</p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="toolbar">
+        <input type="search" id="search" data-i18n-ph="c_search" placeholder="Rechercher un modèle…" />
+        <select id="sort">
+          <option value="def" data-i18n="o1">Trier : recommandé</option>
+          <option value="asc" data-i18n="o2">Prix croissant</option>
+          <option value="desc" data-i18n="o3">Prix décroissant</option>
+          <option value="cc" data-i18n="o4">Cylindrée</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden data-i18n="c_empty">Aucun modèle ne correspond à votre recherche.</p>
+    </div>
+  </section>
+
+  <!-- ============ ATELIER ============ -->
+  <section class="band band--ink" id="atelier">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="a_eye">Notre atelier</p>
+        <h2 data-i18n="a_title">Assemblé ici.<br/>Contrôlé ici.</h2>
+        <p class="muted" data-i18n="a_txt">Nos motos arrivent des meilleures usines chinoises. Dans notre atelier de Casablanca, nos mécaniciens les montent, les règlent et les testent une par une. Vous achetez une moto vérifiée, pas un carton.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><span class="ico" data-ico="factory"></span><div><h3 data-i18n="st1">Sélection usine</h3><p data-i18n="st1t">Partenariats directs avec des constructeurs reconnus en Chine, pièces d'origine.</p></div></li>
+        <li><span class="ico" data-ico="wrench"></span><div><h3 data-i18n="st2">Assemblage</h3><p data-i18n="st2t">Cadre, moteur, faisceau électrique, freinage : tout est monté par nos mécaniciens.</p></div></li>
+        <li><span class="ico" data-ico="check"></span><div><h3 data-i18n="st3">Contrôle en 50 points</h3><p data-i18n="st3t">Essai moteur, freins, éclairage, serrages. Rien ne sort sans validation.</p></div></li>
+        <li><span class="ico" data-ico="key"></span><div><h3 data-i18n="st4">Remise des clés</h3><p data-i18n="st4t">Livraison ou retrait à l'atelier, papiers prêts, premier entretien offert.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ FINANCEMENT ============ -->
+  <section class="band" id="financement">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="f_eye">Financement</p>
+        <h2 data-i18n="f_title">Roulez maintenant,<br/>payez en plusieurs fois</h2>
+        <p class="muted" data-i18n="f_txt">Paiement en mensualités avec nos partenaires de crédit. La réponse définitive dépend de l'étude de votre dossier.</p>
+        <ul class="checks">
+          <li data-i18n="f_c1">Apport à partir de 10 %</li>
+          <li data-i18n="f_c2">De 6 à 36 mois</li>
+          <li data-i18n="f_c3">Réponse sous 48h</li>
+        </ul>
+      </div>
+      <form class="calc reveal" id="calc" onsubmit="return false">
+        <div class="calc__res">
+          <span data-i18n="f_res">Mensualité estimée</span>
+          <strong id="c-res">—</strong>
+        </div>
+        <label><span data-i18n="f_l1">Prix de la moto</span> <output id="o-price"></output>
+          <input type="range" id="c-price" min="8000" max="80000" step="500" value="24900" /></label>
+        <label><span data-i18n="f_l2">Apport</span> <output id="o-down"></output>
+          <input type="range" id="c-down" min="10" max="60" step="5" value="20" /></label>
+        <label><span data-i18n="f_l3">Durée</span> <output id="o-months"></output>
+          <input type="range" id="c-months" min="6" max="36" step="6" value="24" /></label>
+        <small class="muted" data-i18n="f_note">Taux indicatif de 9 % par an. Simulation non contractuelle.</small>
+        <a class="btn btn--red btn--block wa" data-wa="credit" target="_blank" rel="noopener" data-i18n="f_btn">Demander ce financement</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="band band--ink" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow" data-i18n="sv_eye">Services</p>
+        <h2 data-i18n="sv_title">Après l'achat, on reste là</h2>
+      </div>
+      <div class="services">
+        <article class="reveal"><span class="ico" data-ico="shield"></span><h3 data-i18n="sv1">Garantie 12 mois</h3><p data-i18n="sv1t">Moteur et pièces principales couverts, réparation dans notre atelier.</p></article>
+        <article class="reveal"><span class="ico" data-ico="wrench"></span><h3 data-i18n="sv2">Entretien & réparation</h3><p data-i18n="sv2t">Vidange, révision, freinage, électricité. Toutes marques chinoises.</p></article>
+        <article class="reveal"><span class="ico" data-ico="gear"></span><h3 data-i18n="sv3">Pièces détachées</h3><p data-i18n="sv3t">Stock permanent : filtres, plaquettes, chaînes, carrosserie.</p></article>
+        <article class="reveal"><span class="ico" data-ico="truck"></span><h3 data-i18n="sv4">Livraison au Maroc</h3><p data-i18n="sv4t">48h à Casablanca, expédition vers Rabat, Marrakech, Tanger, Agadir, Fès.</p></article>
+        <article class="reveal"><span class="ico" data-ico="doc"></span><h3 data-i18n="sv5">Carte grise</h3><p data-i18n="sv5t">Nous gérons l'immatriculation pour vous, sur demande.</p></article>
+        <article class="reveal"><span class="ico" data-ico="fleet"></span><h3 data-i18n="sv6">Flottes pro</h3><p data-i18n="sv6t">Tarifs volume pour livreurs, commerçants et entreprises.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="band" id="contact">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow" data-i18n="ct_eye">Contact</p>
+        <h2 data-i18n="ct_title">Venez l'essayer<br/>à Casablanca</h2>
+        <ul class="infos">
+          <li><b data-i18n="ct_a">Adresse</b><span data-i18n="ct_av">Zone industrielle, Casablanca</span></li>
+          <li><b data-i18n="ct_t">Téléphone</b><span dir="ltr">+212 6 00 00 00 00</span></li>
+          <li><b data-i18n="ct_h">Horaires</b><span data-i18n="ct_hv">Lundi – Samedi : 9h – 19h</span></li>
+        </ul>
+        <div class="map" id="map"></div>
+      </div>
+      <form class="form reveal" id="form">
+        <h3 data-i18n="fm_t">Demande de devis</h3>
+        <label><span data-i18n="fm_n">Nom complet</span><input name="nom" required /></label>
+        <label><span data-i18n="fm_p">Téléphone</span><input name="tel" type="tel" required dir="ltr" placeholder="06 …" /></label>
+        <label><span data-i18n="fm_v">Ville</span><input name="ville" /></label>
+        <label><span data-i18n="fm_m">Modèle souhaité</span><select name="modele" id="form-model"></select></label>
+        <label><span data-i18n="fm_msg">Message</span><textarea name="msg" rows="3"></textarea></label>
+        <button class="btn btn--red btn--block" type="submit" data-i18n="fm_b">Préparer le message WhatsApp</button>
+        <div class="form__ok" id="form-ok" hidden>
+          <p data-i18n="fm_ok">Votre demande est prête.</p>
+          <a class="btn btn--ghost btn--block" id="form-link" target="_blank" rel="noopener" data-i18n="fm_open">Ouvrir WhatsApp pour l'envoyer</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <a href="#top" class="logo"><span class="logo__mark">R</span><span class="logo__text">ROUGE<b>MOTO</b></span></a>
+      <p data-i18n="ft">Assemblage et vente de motos, scooters et triporteurs · Casablanca, Maroc</p>
+      <p class="note" data-i18n="ft_note">Maquette de présentation : modèles, prix et coordonnées indicatifs.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float wa" data-wa="hello" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
+
+  <dialog class="modal" id="modal">
+    <button class="modal__x" id="modal-x" aria-label="×">×</button>
+    <div class="modal__body" id="modal-body"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
