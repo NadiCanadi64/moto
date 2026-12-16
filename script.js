@@ -4,35 +4,35 @@ const CONFIG = { whatsapp: "212600000000", taux: 0.09 };
 
 /* ============ CATALOGUE ============ */
 const PRODUITS = [
-  { nom: "City 50", cat: "scooter", art: "scooter", cc: 50, prix: 9900, badge: "promo", ch: 3.5, vmax: 45, res: 4.5, poids: 82, cols: ["#e10600", "#0b0b0c", "#ffffff"],
+  { nom: "City 50", cat: "scooter", art: "scooter", cc: 50, prix: 9900, badge: "promo", ch: 3.5, vmax: 45, res: 4.5, poids: 82, cols: ["#e31b23", "#0b0b0c", "#ffffff"],
     fr: "Le scooter idéal pour la ville : léger, économique et facile à garer.", ar: "السكوتر المثالي للمدينة: خفيف، اقتصادي وسهل الركن." },
-  { nom: "Urban 125", cat: "scooter", art: "scooter", cc: 125, prix: 15900, badge: "best", ch: 8.5, vmax: 90, res: 6, poids: 108, cols: ["#0b0b0c", "#e10600", "#ffffff"],
+  { nom: "Urban 125", cat: "scooter", art: "scooter", cc: 125, prix: 15900, badge: "best", ch: 8.5, vmax: 90, res: 6, poids: 108, cols: ["#0b0b0c", "#e31b23", "#ffffff"],
     fr: "Moteur 4 temps fiable, grand coffre et freins à disque. Le choix préféré des livreurs.", ar: "محرك رباعي الأشواط موثوق، صندوق كبير وفرامل قرصية. الاختيار المفضل لعمال التوصيل." },
-  { nom: "Maxi 250", cat: "scooter", art: "scooter", cc: 250, prix: 32900, badge: "new", ch: 18, vmax: 125, res: 12, poids: 165, cols: ["#0b0b0c", "#e10600"],
+  { nom: "Maxi 250", cat: "scooter", art: "scooter", cc: 250, prix: 32900, badge: "new", ch: 18, vmax: 125, res: 12, poids: 165, cols: ["#0b0b0c", "#e31b23"],
     fr: "Maxi-scooter confortable pour la ville et la route : ABS, écran LCD, grand pare-brise.", ar: "سكوتر كبير ومريح للمدينة والطريق: نظام ABS، شاشة رقمية وزجاج أمامي كبير." },
-  { nom: "Street 125", cat: "moto", art: "moto", cc: 125, prix: 13900, ch: 10, vmax: 95, res: 12, poids: 112, cols: ["#e10600", "#0b0b0c"],
+  { nom: "Street 125", cat: "moto", art: "moto", cc: 125, prix: 13900, ch: 10, vmax: 95, res: 12, poids: 112, cols: ["#e31b23", "#0b0b0c"],
     fr: "Moto 125 robuste et économique, très facile d'entretien. Environ 2,5 L / 100 km.", ar: "دراجة 125 متينة واقتصادية وسهلة الصيانة. حوالي 2.5 لتر لكل 100 كم." },
-  { nom: "Road 200", cat: "moto", art: "moto", cc: 200, prix: 19900, ch: 15, vmax: 110, res: 14, poids: 130, cols: ["#0b0b0c", "#e10600"],
+  { nom: "Road 200", cat: "moto", art: "moto", cc: 200, prix: 19900, ch: 15, vmax: 110, res: 14, poids: 130, cols: ["#0b0b0c", "#e31b23"],
     fr: "Polyvalente et solide, à l'aise en ville comme sur nationale.", ar: "متعددة الاستعمالات وصلبة، مريحة في المدينة وعلى الطريق الوطنية." },
-  { nom: "Naked 300", cat: "moto", art: "moto", cc: 300, prix: 34900, ch: 27, vmax: 140, res: 14, poids: 152, cols: ["#e10600", "#0b0b0c", "#ffffff"],
+  { nom: "Naked 300", cat: "moto", art: "moto", cc: 300, prix: 34900, ch: 27, vmax: 140, res: 14, poids: 152, cols: ["#e31b23", "#0b0b0c", "#ffffff"],
     fr: "Roadster nerveux, bicylindre souple, éclairage full LED et double disque.", ar: "دراجة رودستر قوية بمحرك ثنائي الأسطوانة، إضاءة LED كاملة وقرصين أماميين." },
-  { nom: "RS 300", cat: "sport", art: "sport", cc: 300, prix: 39900, ch: 29, vmax: 150, res: 13, poids: 158, cols: ["#e10600", "#0b0b0c", "#ffffff"],
+  { nom: "RS 300", cat: "sport", art: "sport", cc: 300, prix: 39900, ch: 29, vmax: 150, res: 13, poids: 158, cols: ["#e31b23", "#0b0b0c", "#ffffff"],
     fr: "Sportive carénée au look agressif. Injection, ABS double canal, écran TFT.", ar: "دراجة رياضية بتصميم جريء. حقن إلكتروني، ABS مزدوج وشاشة TFT." },
-  { nom: "RR 600", cat: "sport", art: "sport", cc: 600, prix: 54900, badge: "new", ch: 58, vmax: 195, res: 16, poids: 198, cols: ["#e10600", "#0b0b0c", "#ffffff"],
+  { nom: "RR 600", cat: "sport", art: "sport", cc: 600, prix: 54900, badge: "new", ch: 58, vmax: 195, res: 16, poids: 198, cols: ["#e31b23", "#0b0b0c", "#ffffff"],
     fr: "Notre sportive phare : 600cc, fourche inversée, étriers radiaux, ABS.", ar: "دراجتنا الرياضية الرائدة: 600 سي سي، شوكة مقلوبة، مكابح شعاعية وABS." },
-  { nom: "Naked 600", cat: "moto", art: "moto", cc: 600, prix: 57900, ch: 60, vmax: 190, res: 17, poids: 195, cols: ["#0b0b0c", "#e10600"],
+  { nom: "Naked 600", cat: "moto", art: "moto", cc: 600, prix: 57900, ch: 60, vmax: 190, res: 17, poids: 195, cols: ["#0b0b0c", "#e31b23"],
     fr: "Roadster grosse cylindrée, couple généreux, confortable sur les longs trajets.", ar: "رودستر بسعة كبيرة وعزم قوي، مريحة في الرحلات الطويلة." },
-  { nom: "Cross 150", cat: "trail", art: "trail", cc: 150, prix: 17900, ch: 12, vmax: 95, res: 7, poids: 105, cols: ["#e10600", "#ffffff"],
+  { nom: "Cross 150", cat: "trail", art: "trail", cc: 150, prix: 17900, ch: 12, vmax: 95, res: 7, poids: 105, cols: ["#e31b23", "#ffffff"],
     fr: "Tout-terrain légère avec suspensions à grand débattement. Idéale pour la piste.", ar: "دراجة خفيفة للطرق الوعرة بنظام تعليق طويل. مثالية للمسالك." },
-  { nom: "Trail 250", cat: "trail", art: "trail", cc: 250, prix: 27900, ch: 21, vmax: 120, res: 10, poids: 128, cols: ["#e10600", "#0b0b0c"],
+  { nom: "Trail 250", cat: "trail", art: "trail", cc: 250, prix: 27900, ch: 21, vmax: 120, res: 10, poids: 128, cols: ["#e31b23", "#0b0b0c"],
     fr: "Trail route et piste, robuste pour les routes du Maroc, de l'Atlas au désert.", ar: "دراجة للطريق والمسالك، متينة لطرق المغرب من الأطلس إلى الصحراء." },
-  { nom: "Cargo 150", cat: "triporteur", art: "triporteur", cc: 150, prix: 26900, badge: "pro", ch: 10, vmax: 60, res: 10, poids: 260, charge: 500, cols: ["#e10600", "#0b0b0c"],
+  { nom: "Cargo 150", cat: "triporteur", art: "triporteur", cc: 150, prix: 26900, badge: "pro", ch: 10, vmax: 60, res: 10, poids: 260, charge: 500, cols: ["#e31b23", "#0b0b0c"],
     fr: "Triporteur de travail avec benne, 500 kg de charge utile. Idéal pour les commerçants.", ar: "دراجة ثلاثية للعمل بصندوق حمولة 500 كغ. مثالية للتجار." },
-  { nom: "Cargo 200 Pro", cat: "triporteur", art: "triporteur", cc: 200, prix: 31900, badge: "pro", ch: 14, vmax: 65, res: 12, poids: 290, charge: 800, cols: ["#0b0b0c", "#e10600"],
+  { nom: "Cargo 200 Pro", cat: "triporteur", art: "triporteur", cc: 200, prix: 31900, badge: "pro", ch: 14, vmax: 65, res: 12, poids: 290, charge: 800, cols: ["#0b0b0c", "#e31b23"],
     fr: "Triporteur renforcé, benne basculante et marche arrière. 800 kg de charge utile.", ar: "دراجة ثلاثية معززة بصندوق قلاب ورجوع للخلف. حمولة 800 كغ." },
-  { nom: "E-City", cat: "electrique", art: "escooter", cc: 0, prix: 11900, badge: "elec", ch: 2.7, vmax: 50, auto: 70, poids: 78, cols: ["#ffffff", "#e10600", "#0b0b0c"],
+  { nom: "E-City", cat: "electrique", art: "escooter", cc: 0, prix: 11900, badge: "elec", ch: 2.7, vmax: 50, auto: 70, poids: 78, cols: ["#ffffff", "#e31b23", "#0b0b0c"],
     fr: "Scooter 100 % électrique, batterie lithium amovible, rechargeable à la maison.", ar: "سكوتر كهربائي 100%، بطارية ليثيوم قابلة للنزع وتُشحن في المنزل." },
-  { nom: "E-Cargo", cat: "electrique", art: "triporteur", cc: 0, prix: 29900, badge: "elec", ch: 4, vmax: 45, auto: 80, poids: 280, charge: 500, cols: ["#e10600", "#0b0b0c"],
+  { nom: "E-Cargo", cat: "electrique", art: "triporteur", cc: 0, prix: 29900, badge: "elec", ch: 4, vmax: 45, auto: 80, poids: 280, charge: 500, cols: ["#e31b23", "#0b0b0c"],
     fr: "Triporteur électrique silencieux et économique pour les livraisons en ville.", ar: "دراجة ثلاثية كهربائية صامتة واقتصادية للتوصيل داخل المدينة." }
 ];
 
@@ -78,7 +78,18 @@ const T = {
 const AR = {
   nav1: "الكتالوج", nav2: "الورشة", nav3: "التمويل", nav4: "الخدمات", nav5: "اتصل بنا", wa: "واتساب",
   h_eye: "تُجمَّع في الدار البيضاء · توصيل لكل المغرب",
-  h_title: "الطريق<br/>بـ<em>الأحمر</em><br/>والأسود.",
+  h_title: '<span>الطريق</span><span class="accent">بالأحمر</span><span>والأسود.</span>',
+  st_bar: "المعرض مفتوح · الإثنين – السبت · 9:00 – 19:00", st_country: "الدار البيضاء · المغرب", scroll: "مرّر",
+  g_txt: "ست عائلات، من الدراجة الحضرية الصغيرة إلى الدراجة الثلاثية للعمل. اختر فئة لتصفية الكتالوج.",
+  sh_mark: "الموديل الرائد · 01", sh_note: "صورة توضيحية",
+  a_quote: "لا شيء يخرج من الورشة دون أن يُجرَّب على الطريق.",
+  sv_txt: "الضمان، الصيانة، قطع الغيار والإجراءات: محاور واحد، في ورشتنا بالدار البيضاء.",
+  q_eye: "أسئلة شائعة", q_title: "قبل زيارة الورشة", q_txt: "إجابات الأسئلة الأكثر تكراراً. لأي سؤال آخر، راسلنا على واتساب.",
+  q1: "هل الدراجات جديدة؟", q1a: "نعم. جميع دراجاتنا جديدة، تُجمَّع في ورشتنا بقطع أصلية ثم تُفحص قبل تسليم المفاتيح.",
+  q2: "هل يمكنني تجربة الدراجة قبل الشراء؟", q2a: "نعم، بموعد مسبق في ورشة الدار البيضاء. احجز تجربتك من بطاقة الموديل أو عبر واتساب.",
+  q3: "ما الوثائق المطلوبة للتمويل؟", q3a: "عادةً بطاقة التعريف، ما يثبت الدخل وما يثبت السكن. يؤكد لكم شريكنا في القروض القائمة الدقيقة.",
+  q4: "هل توصلون خارج الدار البيضاء؟", q4a: "نعم، نشحن إلى المدن الرئيسية في المغرب. المدة والتكلفة حسب الوجهة.",
+  ft_h1: "استكشف", ft_h2: "اشترِ", ft_h3: "تجدوننا", ft_l1: "التشكيلة", ft_l2: "أسئلة شائعة", ft_top: "أعلى الصفحة ↑",
   h_lead: "سكوترات، دراجات نارية من 125 إلى 600 سي سي، دراجات الطرق الوعرة والدراجات ثلاثية العجلات. كل دراجة تُجمَّع وتُضبط وتُختبر في ورشتنا قبل تسليمها لكم.",
   h_b1: "تصفح الكتالوج", h_b2: "احسب القسط", s1: "موديل متوفر", s2: "شهراً ضمان", s3v: "48 س", s3: "توصيل في الدار البيضاء", from: "ابتداءً من",
   g_eye: "تشكيلتنا", g_title: "دراجة لكل طريق",
@@ -127,15 +138,15 @@ const ICONS = {
 const icon = k => `<svg viewBox="0 0 24 24" stroke="#fff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[k]}</svg>`;
 
 /* ============ DESSINS DES MOTOS ============ */
-const wheel = (x, y, r, rim = "#e10600") => `
+const wheel = (x, y, r, rim = "#e31b23") => `
   <circle cx="${x}" cy="${y}" r="${r}" fill="#0b0b0c" stroke="#3a3a40" stroke-width="${r * .28}"/>
   <circle cx="${x}" cy="${y}" r="${r * .62}" fill="none" stroke="${rim}" stroke-width="2"/>
   <g class="spokes">${[0, 60, 120].map(a => `<line x1="${x}" y1="${y - r * .6}" x2="${x}" y2="${y + r * .6}" stroke="#666" stroke-width="2" transform="rotate(${a} ${x} ${y})"/>`).join("")}</g>
   <circle cx="${x}" cy="${y}" r="${r * .18}" fill="#888"/>`;
 
-function art(type, c = "#e10600") {
+function art(type, c = "#e31b23") {
   const d = c === "#0b0b0c" ? "#26262b" : c;
-  const hi = c === "#ffffff" ? "#e10600" : "rgba(255,255,255,.35)";
+  const hi = c === "#ffffff" ? "#e31b23" : "rgba(255,255,255,.35)";
   const sh = "rgba(0,0,0,.28)";
   const S = {
     sport: `${wheel(55, 112, 28)}${wheel(188, 112, 28)}
@@ -190,7 +201,7 @@ function art(type, c = "#e10600") {
       <path d="M28 86 Q32 60 78 62 L122 62 Q126 92 142 94 L162 94 L172 54 L188 46 Q202 72 196 102 L172 108 L130 108 Q98 112 74 106 Q36 104 28 86Z" fill="${d}"/>
       <path d="M130 108 L172 108 L162 94 L142 94Z" fill="#111"/>
       <path d="M56 61 Q86 46 124 56 L122 64 L58 65Z" fill="#111"/>
-      <path d="M86 70 L74 88 L84 88 L78 102 L96 80 L86 80 L92 70Z" fill="${c === "#ffffff" ? "#e10600" : "#fff"}"/>
+      <path d="M86 70 L74 88 L84 88 L78 102 L96 80 L86 80 L92 70Z" fill="${c === "#ffffff" ? "#e31b23" : "#fff"}"/>
       <line x1="183" y1="48" x2="176" y2="26" stroke="#26262b" stroke-width="6"/>
       <line x1="164" y1="26" x2="192" y2="23" stroke="#111" stroke-width="4" stroke-linecap="round"/>
       <path d="M190 50 L200 58 L192 64Z" fill="#7fd6ff"/>`,
@@ -235,15 +246,15 @@ function setLang(l) {
 $$(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
 /* ============ RENDU ============ */
-let filtre = "all", showColor = "#e10600";
+let filtre = "all", showColor = "#e31b23";
 
 function refresh() {
   const tx = t();
-  $("#ticker").innerHTML = [...tx.ticker, ...tx.ticker].map(s => `<span>${s}</span><span>★</span>`).join("");
+  $("#ticker").innerHTML = [...tx.ticker, ...tx.ticker].map(s => `<span>${s}</span><i></i>`).join("");
   $$(".js-price").forEach(el => el.textContent = money(+el.dataset.p));
-  $("#types").innerHTML = ["scooter", "moto", "sport", "trail", "triporteur", "electrique"].map(k => {
+  $("#types").innerHTML = ["scooter", "moto", "sport", "trail", "triporteur", "electrique"].map((k, i) => {
     const p = PRODUITS.find(x => x.cat === k);
-    return `<button class="type reveal is-in" data-cat="${k}"><div><h3>${tx.cats[k]}</h3><small>${tx.models(PRODUITS.filter(x => x.cat === k).length)}</small></div>
+    return `<button class="type" data-cat="${k}"><span>0${i + 1}</span><h3>${tx.cats[k]}</h3><small>${tx.models(PRODUITS.filter(x => x.cat === k).length)}</small>
       <div class="type__art">${art(p.art, p.cols[0])}</div></button>`;
   }).join("");
   $("#filters").innerHTML = Object.keys(tx.cats).map(k => `<button class="chip ${k === filtre ? "is-on" : ""}" data-f="${k}">${tx.cats[k]}</button>`).join("");
@@ -312,7 +323,7 @@ function openP(i) {
       <div class="dots">${tx.colors} : ${p.cols.map(c => `<button style="background:${c}" data-c="${c}" aria-label="${c}"></button>`).join("")}</div>
       <table class="spec-table">${rows.map(x => `<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join("")}</table>
       <a class="btn btn--red btn--block" target="_blank" rel="noopener" href="${wa(tx.msg.order(p.nom, money(p.prix)))}">${tx.order}</a>
-      <a class="btn btn--ghost btn--block" target="_blank" rel="noopener" href="${wa(tx.msg.test(p.nom))}">${tx.test}</a>
+      <a class="btn btn--dark btn--block" target="_blank" rel="noopener" href="${wa(tx.msg.test(p.nom))}">${tx.test}</a>
     </div>`;
   $$(".dots button", modal).forEach(b => b.addEventListener("click", () => $("#m-art").innerHTML = art(p.art, b.dataset.c)));
   modal.showModal();
@@ -367,10 +378,10 @@ $("#map").innerHTML = `<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/
   <path d="M120 300 Q250 220 330 120" fill="none" stroke="#3a3a42" stroke-width="5"/>
   <text x="40" y="70" fill="#4a7a92" font-size="16" font-family="Inter, sans-serif">Océan Atlantique · المحيط الأطلسي</text>
   <circle cx="330" cy="190" r="34" fill="rgba(225,6,0,.15)"/><circle cx="330" cy="190" r="18" fill="rgba(225,6,0,.3)"/>
-  <path d="M330 196 C315 178 312 168 312 162 a18 18 0 0 1 36 0 c0 6 -3 16 -18 34Z" fill="#e10600" stroke="#fff" stroke-width="2"/>
+  <path d="M330 196 C315 178 312 168 312 162 a18 18 0 0 1 36 0 c0 6 -3 16 -18 34Z" fill="#e31b23" stroke="#fff" stroke-width="2"/>
   <circle cx="330" cy="162" r="6" fill="#fff"/>
-  <rect x="352" y="140" width="150" height="40" rx="8" fill="#08080a" stroke="#e10600"/>
-  <text x="427" y="166" text-anchor="middle" fill="#fff" font-size="17" font-family="Bebas Neue, Impact, sans-serif" letter-spacing="2">ROUGE MOTO</text>
+  <rect x="352" y="140" width="150" height="40" rx="8" fill="#08080a" stroke="#e31b23"/>
+  <text x="427" y="166" text-anchor="middle" fill="#fff" font-size="17" font-family="Oswald, sans-serif" font-weight="600">ROUGE MOTO</text>
   <text x="560" y="285" text-anchor="end" fill="#6a6a72" font-size="15" font-family="Inter, sans-serif">Casablanca · الدار البيضاء</text>
 </svg>`;
 
